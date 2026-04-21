@@ -1,4 +1,4 @@
-# SQL-Injection-Vulnerable-Login
+codeuqlaity# SQL-Injection-Vulnerable-Login
 **Status**: :negative_squared_cross_mark:
 ![f1](https://user-images.githubusercontent.com/70995581/233904518-8eae5480-3388-43f3-bd9f-0741252dee91.png)
 - This repo intends to help security researchers implement sql injection techniques on their local host or target system.
